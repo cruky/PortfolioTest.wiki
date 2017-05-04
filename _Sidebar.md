@@ -2,6 +2,6 @@ asasas
 biil
 999
 
-[GitHub](https://github.com/cruky/PortfolioTest/wiki/DIY-Portfolio#how-to-get-things-done)
+[How to get things done](https://github.com/cruky/PortfolioTest/wiki/DIY-Portfolio#how-to-get-things-done)
 
 
